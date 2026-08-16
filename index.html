@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محمد جلال | متابعة تغذية أونلاين</title>
+  <meta name="description" content="متابعة تغذية أونلاين مع محمد جلال بخطة غذائية مخصصة تناسب هدفك وروتينك وحياتك اليومية.">
+  
+  <!-- Favicon / Meta -->
+  <meta name="theme-color" content="#0D1110">
+
+  <!-- Google Fonts: Tajawal & Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       1. Sticky Header & Navbar
+       ======================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <!-- Brand Logo / Name -->
+      <a href="#hero" class="brand-group" aria-label="محمد جلال - أخصائي تغذية">
+        <span class="brand-name">محمد جلال</span>
+        <span class="brand-title">أخصائي تغذية</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links" aria-label="القائمة الرئيسية">
+        <a href="#hero" class="nav-link">الرئيسية</a>
+        <a href="#approach" class="nav-link">طريقة المتابعة</a>
+        <a href="#pricing" class="nav-link">الباقات</a>
+        <a href="#faq" class="nav-link">الأسئلة الشائعة</a>
+        <a href="#payment" class="nav-link">الدفع</a>
+      </nav>
+
+      <!-- Nav Actions (Theme Toggle, CTA, Hamburger) -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button type="button" class="theme-toggle-btn" aria-label="تفعيل الوضع الفاتح" title="تبديل المظهر">
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Desktop CTA -->
+        <a href="#pricing" class="btn btn-primary nav-cta-btn">ابدأ دلوقتي</a>
+
+        <!-- Mobile Hamburger Button -->
+        <button type="button" class="mobile-menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-nav-drawer" id="mobileDrawer">
+      <div class="mobile-nav-links">
+        <a href="#hero" class="mobile-nav-link">
+          <span>الرئيسية</span>
+          <span>←</span>
+        </a>
+        <a href="#approach" class="mobile-nav-link">
+          <span>طريقة المتابعة</span>
+          <span>←</span>
+        </a>
+        <a href="#pricing" class="mobile-nav-link">
+          <span>الباقات</span>
+          <span>←</span>
+        </a>
+        <a href="#faq" class="mobile-nav-link">
+          <span>الأسئلة الشائعة</span>
+          <span>←</span>
+        </a>
+        <a href="#payment" class="mobile-nav-link">
+          <span>الدفع</span>
+          <span>←</span>
+        </a>
+        <a href="#contact" class="mobile-nav-link">
+          <span>تواصل معي</span>
+          <span>←</span>
+        </a>
+      </div>
+      <a href="#pricing" class="btn btn-primary btn-block btn-lg mobile-drawer-cta">ابدأ دلوقتي</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         2. Hero Section
+         ====================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <!-- Content Column -->
+        <div class="hero-content reveal-fade">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-badge">
+              <span class="pulse-dot"></span>
+              متابعة تغذية أونلاين
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            خِس من غير حرمان…<br>
+            <span class="hero-title-highlight">واتعلم تاكل صح بطريقة تناسب حياتك</span>
+          </h1>
+
+          <p class="hero-description">
+            متابعة تغذية أونلاين بخطة مخصصة ليك، مناسبة لأكلك وروتينك وهدفك، مع متابعة مستمرة تساعدك تلتزم وتعرف تتعامل مع الأكل في حياتك اليومية.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary btn-lg">ابدأ معايا دلوقتي</a>
+            <a href="#pricing" class="btn btn-secondary btn-lg">شوف الباقات</a>
+          </div>
+
+          <div class="hero-chips-bar">
+            <div class="hero-chip">
+              <span>📱</span>
+              <span>متابعة أونلاين</span>
+            </div>
+            <div class="hero-chip">
+              <span>🥗</span>
+              <span>خطة مخصصة</span>
+            </div>
+            <div class="hero-chip">
+              <span>💬</span>
+              <span>متابعة مستمرة</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual / Photo Column -->
+        <div class="hero-visual reveal-fade">
+          <div class="hero-image-card">
+            <div class="hero-image-wrapper">
+              <img src="images/mohamed-galal.jpg" alt="محمد جلال - أخصائي تغذية" class="hero-img" loading="eager" width="420" height="560">
+              <div class="hero-image-overlay"></div>
+            </div>
+            <div class="hero-image-badge">
+              <div>
+                <div class="hero-badge-title">محمد جلال</div>
+                <div class="hero-badge-subtitle">أخصائي تغذية • متابعة أونلاين</div>
+              </div>
+              <span class="pulse-dot"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. Relatability Section (Pain Points)
+         ====================================================================== -->
+    <section class="section relatability-section" id="relatability">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-eyebrow">
+            <span class="eyebrow-badge">التحديات اليومية</span>
+          </div>
+          <h2 class="section-title">حاسس إن الدايت دايمًا بيبدأ وينتهي؟</h2>
+          <p class="section-description">المشكلة مش دايمًا فيك… ساعات المشكلة إن النظام نفسه مش مناسب لحياتك.</p>
+        </div>
+
+        <div class="relatability-grid">
+          <!-- Card 01 -->
+          <div class="problem-card reveal-fade">
+            <div class="problem-card-num">01</div>
+            <h3 class="problem-card-title">بتبدأ وبتوقف</h3>
+            <p class="problem-card-desc">تتحمس كام يوم وبعدها ترجع لنفس العادات.</p>
+          </div>
+
+          <!-- Card 02 -->
+          <div class="problem-card reveal-fade">
+            <div class="problem-card-num">02</div>
+            <h3 class="problem-card-title">مش عارف تاكل إيه</h3>
+            <p class="problem-card-desc">كل يوم نصيحة مختلفة ومش عارف إيه الصح بالنسبة ليك.</p>
+          </div>
+
+          <!-- Card 03 -->
+          <div class="problem-card reveal-fade">
+            <div class="problem-card-num">03</div>
+            <h3 class="problem-card-title">الأكل برا البيت</h3>
+            <p class="problem-card-desc">الشغل والخروجات والمناسبات بيخلّوا الالتزام أصعب.</p>
+          </div>
+
+          <!-- Card 04 -->
+          <div class="problem-card reveal-fade">
+            <div class="problem-card-num">04</div>
+            <h3 class="problem-card-title">محتاج حد يتابعك</h3>
+            <p class="problem-card-desc">وجود متابعة يساعدك تفضل مركز وتعرف تعدل لما حاجة متظبطش.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. Nutrition Approach
+         ====================================================================== -->
+    <section class="section approach-section" id="approach">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-eyebrow">
+            <span class="eyebrow-badge">فلسفة المتابعة</span>
+          </div>
+          <h2 class="section-title">مش هنعمل دايت يعطّل حياتك</h2>
+          <p class="section-description">هنشتغل على طريقة أكل تقدر تعيش بيها، مش نظام تمشي عليه فترة وتسيبه.</p>
+        </div>
+
+        <div class="approach-grid">
+          <!-- Block 01 -->
+          <div class="approach-card reveal-fade">
+            <div class="approach-card-header">
+              <div class="approach-icon-wrap">
+                <svg class="approach-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </div>
+              <span class="approach-step-num">01</span>
+            </div>
+            <h3 class="approach-card-title">نفهم حالتك</h3>
+            <p class="approach-card-desc">نعرف هدفك، روتينك، عاداتك الغذائية وطبيعة يومك.</p>
+          </div>
+
+          <!-- Block 02 -->
+          <div class="approach-card reveal-fade">
+            <div class="approach-card-header">
+              <div class="approach-icon-wrap">
+                <svg class="approach-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                  <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+              </div>
+              <span class="approach-step-num">02</span>
+            </div>
+            <h3 class="approach-card-title">خطة مناسبة ليك</h3>
+            <p class="approach-card-desc">الخطة بتتعمل على حسب احتياجاتك وتفضيلاتك وطريقة حياتك.</p>
+          </div>
+
+          <!-- Block 03 -->
+          <div class="approach-card reveal-fade">
+            <div class="approach-card-header">
+              <div class="approach-icon-wrap">
+                <svg class="approach-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <span class="approach-step-num">03</span>
+            </div>
+            <h3 class="approach-card-title">متابعة مستمرة</h3>
+            <p class="approach-card-desc">نراجع مع بعض إيه اللي ماشي وإيه اللي محتاج يتظبط.</p>
+          </div>
+
+          <!-- Block 04 -->
+          <div class="approach-card reveal-fade">
+            <div class="approach-card-header">
+              <div class="approach-icon-wrap">
+                <svg class="approach-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="23 4 23 10 17 10"></polyline>
+                  <polyline points="1 20 1 14 7 14"></polyline>
+                  <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                </svg>
+              </div>
+              <span class="approach-step-num">04</span>
+            </div>
+            <h3 class="approach-card-title">تعديل الخطة</h3>
+            <p class="approach-card-desc">لأن حياتك مش ثابتة، الخطة كمان ممكن تتغير حسب احتياجك.</p>
+          </div>
+
+          <!-- Block 05 -->
+          <div class="approach-card reveal-fade">
+            <div class="approach-card-header">
+              <div class="approach-icon-wrap">
+                <svg class="approach-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </div>
+              <span class="approach-step-num">05</span>
+            </div>
+            <h3 class="approach-card-title">دعم واستفسارات</h3>
+            <p class="approach-card-desc">تقدر تسأل عن الأكل والبدائل والخروجات والمناسبات والأكل برا البيت.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. How It Works (Timeline)
+         ====================================================================== -->
+    <section class="section how-it-works-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-eyebrow">
+            <span class="eyebrow-badge">خطوات الاشتراك</span>
+          </div>
+          <h2 class="section-title">هتبدأ إزاي؟</h2>
+          <p class="section-description">خطوات بسيطة وواضحة عشان نبدأ رحلة المتابعة مع بعض.</p>
+        </div>
+
+        <div class="steps-timeline">
+          <!-- Step 01 -->
+          <div class="step-card reveal-fade">
+            <div class="step-header">
+              <div class="step-badge">1</div>
+              <h3 class="step-card-title">اختار الباقة</h3>
+            </div>
+            <p class="step-card-desc">اختار المدة المناسبة ليك من الباقات الموجودة.</p>
+          </div>
+
+          <!-- Step 02 -->
+          <div class="step-card reveal-fade">
+            <div class="step-header">
+              <div class="step-badge">2</div>
+              <h3 class="step-card-title">ادفع</h3>
+            </div>
+            <p class="step-card-desc">الدفع متاح عن طريق InstaPay والمحافظ الإلكترونية.</p>
+          </div>
+
+          <!-- Step 03 -->
+          <div class="step-card reveal-fade">
+            <div class="step-header">
+              <div class="step-badge">3</div>
+              <h3 class="step-card-title">ابعت تأكيد الدفع</h3>
+            </div>
+            <p class="step-card-desc">بعد التحويل ابعت صورة الإيصال عشان نبدأ إجراءات الاشتراك.</p>
+          </div>
+
+          <!-- Step 04 -->
+          <div class="step-card reveal-fade">
+            <div class="step-header">
+              <div class="step-badge">4</div>
+              <h3 class="step-card-title">نبدأ المتابعة</h3>
+            </div>
+            <p class="step-card-desc">هنجمع بياناتك ونبدأ تجهيز خطتك ومتابعتك.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. Pricing Plans
+         ====================================================================== -->
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-eyebrow">
+            <span class="eyebrow-badge">باقات المتابعة</span>
+          </div>
+          <h2 class="section-title">اختار الباقة المناسبة ليك</h2>
+          <p class="section-description">كل ما المدة تطول، تقدر تشتغل على عاداتك بشكل أهدى وأفضل.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- 1 Month Plan -->
+          <div class="pricing-card reveal-fade">
+            <div class="pricing-header">
+              <h3 class="pricing-plan-name">شهر</h3>
+              <div class="pricing-price-box">
+                <span class="pricing-amount">600</span>
+                <span class="pricing-currency">جنيه</span>
+              </div>
+              <p class="pricing-plan-desc">مناسبة لو عايز تبدأ وتجرب المتابعة.</p>
+            </div>
+
+            <div class="pricing-divider"></div>
+
+            <ul class="pricing-features">
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>خطة غذائية مخصصة</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>متابعة أونلاين</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>تعديل الخطة حسب الاحتياج</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>دعم واستفسارات</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>توجيه عملي للأكل اليومي</span>
+              </li>
+            </ul>
+
+            <a href="#payment" class="btn btn-secondary btn-block">اشترك في باقة الشهر</a>
+          </div>
+
+          <!-- 3 Months Plan (Featured) -->
+          <div class="pricing-card is-featured reveal-fade">
+            <span class="pricing-card-badge pricing-badge-gold">الأكثر قيمة ⭐</span>
+            <div class="pricing-header">
+              <h3 class="pricing-plan-name">3 شهور</h3>
+              <div class="pricing-price-box">
+                <span class="pricing-amount">1,200</span>
+                <span class="pricing-currency">جنيه</span>
+              </div>
+              <p class="pricing-plan-desc">اختيار مناسب لو عايز تاخد وقتك في بناء عادات أفضل.</p>
+            </div>
+
+            <div class="pricing-divider"></div>
+
+            <ul class="pricing-features">
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>خطة غذائية مخصصة</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>متابعة مستمرة</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>تعديلات دورية</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>دعم واستفسارات</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>توجيه للأكل برا البيت والمناسبات</span>
+              </li>
+            </ul>
+
+            <a href="#payment" class="btn btn-primary btn-block btn-lg">اختار 3 شهور</a>
+          </div>
+
+          <!-- 6 Months Plan -->
+          <div class="pricing-card reveal-fade">
+            <span class="pricing-card-badge pricing-badge-fire">أفضل توفير 🔥</span>
+            <div class="pricing-header">
+              <h3 class="pricing-plan-name">6 شهور</h3>
+              <div class="pricing-price-box">
+                <span class="pricing-amount">2,000</span>
+                <span class="pricing-currency">جنيه</span>
+              </div>
+              <p class="pricing-plan-desc">للي عايز يشتغل على عاداته على فترة أطول.</p>
+            </div>
+
+            <div class="pricing-divider"></div>
+
+            <ul class="pricing-features">
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>خطة غذائية مخصصة</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>متابعة طويلة المدى</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>تعديلات مستمرة</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>دعم واستفسارات</span>
+              </li>
+              <li class="pricing-feature-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>توجيه عملي في مواقف الحياة اليومية</span>
+              </li>
+            </ul>
+
+            <a href="#payment" class="btn btn-secondary btn-block">ابدأ 6 شهور</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. Dedicated Payment Section
+         ====================================================================== -->
+    <section class="section payment-section" id="payment">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-eyebrow">
+            <span class="eyebrow-badge">طريقة التحويل</span>
+          </div>
+          <h2 class="section-title">الدفع سهل</h2>
+          <p class="section-description">اختار الباقة، اعمل التحويل، وابعت صورة الإيصال عشان نبدأ.</p>
+        </div>
+
+        <div class="payment-card-main reveal-fade">
+          <div class="payment-methods-grid">
+            <!-- Primary InstaPay Box -->
+            <div class="payment-method-box is-primary-method">
+              <div class="payment-method-header">
+                <span class="payment-method-name">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                    <line x1="2" y1="10" x2="22" y2="10"></line>
+                  </svg>
+                  الدفع عن طريق InstaPay
+                </span>
+                <span class="payment-method-tag">الخيار الأساسي</span>
+              </div>
+
+              <div class="payment-number-row">
+                <span class="payment-number">01228070679</span>
+                <button type="button" class="copy-btn" data-copy-target="01228070679" aria-label="انسخ رقم InstaPay">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>انسخ رقم InstaPay</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Secondary Wallets Grid -->
+          <div class="payment-wallets-secondary">
+            <!-- Orange Cash -->
+            <div class="wallet-sub-box">
+              <span class="wallet-sub-title">Orange Cash</span>
+              <div class="wallet-sub-row">
+                <span class="wallet-sub-num">01281715546</span>
+                <button type="button" class="copy-btn" data-copy-target="01281715546" aria-label="انسخ رقم أورانج كاش">
+                  <span>نسخ</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Vodafone Cash -->
+            <div class="wallet-sub-box">
+              <span class="wallet-sub-title">Vodafone Cash</span>
+              <div class="wallet-sub-row">
+                <span class="wallet-sub-num">01010128076</span>
+                <button type="button" class="copy-btn" data-copy-target="01010128076" aria-label="انسخ رقم فودافون كاش">
+                  <span>نسخ</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Receipt Confirmation Info -->
+          <div class="payment-actions-box">
+            <div class="wallet-sub-box" style="width: 100%; max-width: 480px; text-align: center;">
+              <span class="wallet-sub-title">إرسال إيصال الدفع عبر رقم الواتساب:</span>
+              <div class="wallet-sub-row" style="justify-content: center; gap: 1rem; margin-top: 0.5rem;">
+                <span class="payment-number" style="font-size: 1.35rem;">01228070679</span>
+                <button type="button" class="copy-btn" data-copy-target="01228070679" aria-label="انسخ رقم الواتساب">
+                  <span>نسخ</span>
+                </button>
+              </div>
+            </div>
+            <p class="payment-note">بعد إرسال صورة التحويل، هنبدأ فورًا في جمع بياناتك وتجهيز الخطة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. Benefits of Online Coaching
+         ====================================================================== -->
+    <section class="section benefits-section" id="benefits">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-eyebrow">
+            <span class="eyebrow-badge">المميزات</span>
+          </div>
+          <h2 class="section-title">ليه المتابعة أونلاين؟</h2>
+          <p class="section-description">تجربة عملية توفر وقتك وتساعدك تلتزم بدون ضغط المشاوير والمواعيد الثابتة.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <!-- Benefit 1 -->
+          <div class="benefit-card reveal-fade">
+            <div class="benefit-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+            </div>
+            <h3 class="benefit-title">من مكانك</h3>
+            <p class="benefit-desc">مش محتاج تضيّع وقت في المشاوير.</p>
+          </div>
+
+          <!-- Benefit 2 -->
+          <div class="benefit-card reveal-fade">
+            <div class="benefit-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3 class="benefit-title">مناسبة لروتينك</h3>
+            <p class="benefit-desc">المتابعة معمولة عشان تناسب يومك وشغلك.</p>
+          </div>
+
+          <!-- Benefit 3 -->
+          <div class="benefit-card reveal-fade">
+            <div class="benefit-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </div>
+            <h3 class="benefit-title">تواصل مستمر</h3>
+            <p class="benefit-desc">تقدر تسأل عن اختياراتك وتفاصيل أكلك.</p>
+          </div>
+
+          <!-- Benefit 4 -->
+          <div class="benefit-card reveal-fade">
+            <div class="benefit-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="benefit-title">مرونة</h3>
+            <p class="benefit-desc">الخطة ممكن تتعدل حسب ظروفك واحتياجاتك.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         9. What You Get Section
+         ====================================================================== -->
+    <section class="section what-you-get-section" id="what-you-get">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-eyebrow">
+            <span class="eyebrow-badge">محتوى التجربة</span>
+          </div>
+          <h2 class="section-title">مش مجرد جدول أكل</h2>
+          <p class="section-description">الفكرة مش إنك تستلم نظام وتمشي وخلاص. المهم إنك تعرف تتعامل مع الأكل في حياتك الحقيقية.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill 1 -->
+          <div class="skill-pill reveal-fade">
+            <span class="skill-bullet">✓</span>
+            <span class="skill-name">تنظيم الوجبات</span>
+          </div>
+
+          <!-- Skill 2 -->
+          <div class="skill-pill reveal-fade">
+            <span class="skill-bullet">✓</span>
+            <span class="skill-name">التحكم في الكميات</span>
+          </div>
+
+          <!-- Skill 3 -->
+          <div class="skill-pill reveal-fade">
+            <span class="skill-bullet">✓</span>
+            <span class="skill-name">البدائل المناسبة</span>
+          </div>
+
+          <!-- Skill 4 -->
+          <div class="skill-pill reveal-fade">
+            <span class="skill-bullet">✓</span>
+            <span class="skill-name">الأكل برا البيت</span>
+          </div>
+
+          <!-- Skill 5 -->
+          <div class="skill-pill reveal-fade">
+            <span class="skill-bullet">✓</span>
+            <span class="skill-name">التعامل مع الحلويات</span>
+          </div>
+
+          <!-- Skill 6 -->
+          <div class="skill-pill reveal-fade">
+            <span class="skill-bullet">✓</span>
+            <span class="skill-name">الخروجات والمناسبات</span>
+          </div>
+
+          <!-- Skill 7 -->
+          <div class="skill-pill reveal-fade">
+            <span class="skill-bullet">✓</span>
+            <span class="skill-name">اختيارات الأكل اليومية</span>
+          </div>
+
+          <!-- Skill 8 -->
+          <div class="skill-pill reveal-fade">
+            <span class="skill-bullet">✓</span>
+            <span class="skill-name">بناء عادات تقدر تستمر عليها</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         10. Philosophy Section (No Extreme Diets)
+         ====================================================================== -->
+    <section class="section philosophy-section" id="philosophy">
+      <div class="container">
+        <div class="philosophy-box reveal-fade">
+          <h2 class="philosophy-title">مش محتاج تعيش على صدور الفراخ والسلطة 😄</h2>
+          <p class="philosophy-desc">
+            مش الهدف إنك تمنع كل حاجة بتحبها. هنشتغل على الكميات، الاختيارات، البدائل، وتنظيم أكلك بحيث تعرف تاكل صح من غير ما تحس إنك محروم طول الوقت.
+          </p>
+          <div class="philosophy-highlight-tag">
+            الهدف إنك تعرف تاكل صح في حياتك الحقيقية.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         11. FAQ Section (Accordion)
+         ====================================================================== -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-eyebrow">
+            <span class="eyebrow-badge">إجابات واضحة</span>
+          </div>
+          <h2 class="section-title">أسئلة بتتكرر</h2>
+          <p class="section-description">كل الإجابات اللي ممكن تحتاج تعرفها قبل ما تبدأ.</p>
+        </div>
+
+        <div class="faq-container">
+          <!-- Question 1 -->
+          <div class="faq-item reveal-fade">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>هل المتابعة أونلاين؟</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="faq-answer-text">أيوه، المتابعة بالكامل أونلاين.</p>
+            </div>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="faq-item reveal-fade">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>هل الخطة بتكون مخصصة ليا؟</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="faq-answer-text">أيوه، الخطة بتتحدد بناءً على بياناتك وهدفك وروتينك واحتياجاتك.</p>
+            </div>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="faq-item reveal-fade">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>هل أقدر آكل أكل البيت؟</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="faq-answer-text">أيوه، الهدف إن الخطة تكون عملية ومناسبة للأكل اللي بتاكله في حياتك اليومية.</p>
+            </div>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="faq-item reveal-fade">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>هل أقدر آكل برا البيت؟</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="faq-answer-text">أيوه، هتقدر تعرف تختار بشكل أفضل في المطاعم والخروجات والمناسبات.</p>
+            </div>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="faq-item reveal-fade">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>هل فيه متابعة واستفسارات؟</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="faq-answer-text">أيوه، فيه متابعة ودعم واستفسارات خلال فترة الاشتراك.</p>
+            </div>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="faq-item reveal-fade">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>إيه طرق الدفع؟</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="faq-answer-text">الدفع متاح حاليًا عن طريق InstaPay ومحافظ أورانج كاش وفودافون كاش.</p>
+            </div>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="faq-item reveal-fade">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>بعد الدفع أعمل إيه؟</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="faq-answer-text">بعد التحويل ابعت صورة الإيصال عشان نبدأ إجراءات الاشتراك وتجهيز بيانات البداية.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         12. Final CTA Section
+         ====================================================================== -->
+    <section class="section final-cta-section" id="final-cta">
+      <div class="container">
+        <div class="final-cta-card reveal-fade">
+          <h2 class="final-cta-title">جاهز تبدأ؟</h2>
+          <p class="final-cta-desc">
+            اختار الباقة المناسبة ليك وابدأ أول خطوة في طريقة أكل أبسط وأنسب لحياتك.
+          </p>
+
+          <div class="final-cta-btn-wrap">
+            <a href="#pricing" class="btn btn-primary btn-lg">اشترك دلوقتي</a>
+          </div>
+
+          <div class="final-pricing-pills">
+            <span class="price-pill">شهر — 600 جنيه</span>
+            <span class="price-pill">3 شهور — 1,200 جنيه</span>
+            <span class="price-pill">6 شهور — 2,000 جنيه</span>
+          </div>
+
+          <div class="final-payment-info">
+            <span>الدفع عن طريق InstaPay:</span>
+            <strong style="color: var(--accent-primary); direction: ltr; font-family: monospace;">01228070679</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         13. Contact Section
+         ====================================================================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-eyebrow">
+            <span class="eyebrow-badge">تواصل مباشر</span>
+          </div>
+          <h2 class="section-title">عندك سؤال؟</h2>
+          <p class="section-description">لو محتاج تعرف تفاصيل أكتر أو تسأل عن أي حاجة، تقدر تتواصل مباشرة عبر رقم الواتساب:</p>
+        </div>
+
+        <div class="contact-card reveal-fade">
+          <div class="contact-number-card">
+            <span class="contact-number-label">رقم الواتساب</span>
+            <div class="contact-number-val">01228070679</div>
+            <button type="button" class="copy-btn" data-copy-target="01228070679" aria-label="انسخ رقم الواتساب">
+              <span>نسخ الرقم</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       14. Footer
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Brand & Summary -->
+        <div>
+          <div class="footer-brand-title">محمد جلال</div>
+          <div class="footer-brand-sub">أخصائي تغذية — متابعة أونلاين</div>
+          <p class="footer-brand-desc">
+            متابعة تغذية أونلاين بخطة مخصصة تناسب أسلوب حياتك اليومي وتساعدك تبني عادات صحية مستمرة.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="footer-col-title">روابط سريعة</h3>
+          <ul class="footer-links-list">
+            <li><a href="#hero" class="footer-link">الرئيسية</a></li>
+            <li><a href="#approach" class="footer-link">طريقة المتابعة</a></li>
+            <li><a href="#pricing" class="footer-link">الباقات</a></li>
+            <li><a href="#faq" class="footer-link">الأسئلة الشائعة</a></li>
+            <li><a href="#payment" class="footer-link">الدفع</a></li>
+          </ul>
+        </div>
+
+        <!-- Payment Info -->
+        <div>
+          <h3 class="footer-col-title">طرق الدفع</h3>
+          <div class="footer-payment-info">
+            <div class="footer-pay-item"><strong>InstaPay:</strong> 01228070679</div>
+            <div class="footer-pay-item"><strong>Orange Cash:</strong> 01281715546</div>
+            <div class="footer-pay-item"><strong>Vodafone Cash:</strong> 01010128076</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© 2026 محمد جلال. جميع الحقوق محفوظة.</div>
+        <a href="#hero" id="backToTopBtn" class="back-to-top-btn">العودة للأعلى ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/script.js"></script>
+</body>
+</html>
